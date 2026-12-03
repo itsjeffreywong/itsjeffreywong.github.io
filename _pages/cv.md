@@ -29,26 +29,26 @@ Supervisor: Dr. Kiffer Card
 **Graduate Research Assistant**<br>
 [Healthy Ecologies and Lifestyles (HEAL) Lab](https://heal-lab.ca)<br>
 Faculty of Health Sciences, Simon Fraser University<br>
-September 2026 – Present · Supervisor: Dr. Kiffer Card
+Sep 2026 – Present · Supervisor: Dr. Kiffer Card
 
 Provincial scale-up and evaluation of social prescribing for older adults in British Columbia.
 
 **Research Assistant and Knowledge Translation Lead**<br>
 [Innovation in Dementia and Aging (IDEA) Lab](https://idea.nursing.ubc.ca)<br>
 MacIsaac School of Nursing, The University of British Columbia<br>
-January 2025 – September 2026 · Supervisor: Dr. Lillian Hung
+Jan 2025 – Sep 2026 · Supervisor: Dr. Lillian Hung
 
 Led a scoping review of community-based social supports for 2S/LGBTQ+ older adults, collaborated with community partners throughout the review, and managed lab social media.
 
 **Research Assistant**<br>
 Department of Psychology, Trinity Western University<br>
-November 2025 – June 2026 · Supervisor: Dr. Yeeun Archer Lee
+Nov 2025 – Jun 2026 · Supervisor: Dr. Yeeun Archer Lee
 
 Contributed to a brief report and infographic on loneliness and social isolation among sexual and gender minority older adults, including secondary analysis of the Canadian Social Connection Survey.
 
 **Research Assistant**<br>
 Vancouver Coastal Health<br>
-September 2023 – December 2024 · Supervisor: Ms. Margurite Wong
+Sep 2023 – Dec 2024 · Supervisor: Ms. Margurite Wong
 
 Supported implementation and evaluation of a virtual seated dance program for older adults in long-term care, with dissemination at research and gerontology conferences.
 
@@ -56,11 +56,11 @@ Supported implementation and evaluation of a virtual seated dance program for ol
 
 **Graduate Teaching Assistant**<br>
 Faculty of Health Sciences, Simon Fraser University<br>
-September – December 2026 · Fundamental Epidemiological Concepts and Approaches (HSCI 341)
+Sep 2026 – Dec 2026 · Fundamental Epidemiological Concepts and Approaches (HSCI 341)
 
 **Teaching Assistant**<br>
 Department of Sociology and Anthropology, Trinity Western University<br>
-January – May 2026 · Introduction to Sociology (SOCI 101)
+Jan 2026 – May 2026 · Introduction to Sociology (SOCI 101)
 
 See the [teaching page]({{ '/teaching/' | relative_url }}) for details.
 
