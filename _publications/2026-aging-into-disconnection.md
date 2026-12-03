@@ -1,7 +1,7 @@
 ---
 title: Aging Into Disconnection? Age Differences in Social Connection and Loneliness Among Sexual Minority Adults in Canada
 category: reports
-date: '2026-01-01'
+date: '2026-05-12'
 date_precision: year
 publication_year: 2026
 venue: Canadian Alliance for Social Connection and Health
